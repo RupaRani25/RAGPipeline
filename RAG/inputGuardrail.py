@@ -56,3 +56,4 @@ async def chat_endpoint(query: UserQuery):
     clean_prompt = await run_input_guardrail(query.prompt)
     # Proceed to main agent / RAG execution with clean_prompt
     return {"status": "accepted", "sanitized_prompt": clean_prompt}
+
