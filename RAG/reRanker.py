@@ -24,3 +24,5 @@ def rerank_chunks_local(
     # Sort descending by cross-encoder relevance score
     reranked = sorted(chunks, key=lambda x: x["rerank_score"], reverse=True)
     return reranked[:top_n]
+
+
